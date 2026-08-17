@@ -1,0 +1,13 @@
+# Local secrets and dumps — never commit even if the skill is copied into a repo.
+.local/
+*.local
+*.token
+clickup-dumps/
+
+# Windows / macOS / editor noise.
+desktop.ini
+Thumbs.db
+.DS_Store
+*.swp
+.vscode/
+.idea/

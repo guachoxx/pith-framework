@@ -1,0 +1,67 @@
+{
+  "ran_at": "2026-05-22T16:54:47.7151641+02:00",
+  "workspace": "<workspace_id>",
+  "task_id": "<task_id>",
+  "doc_id": "<doc_id>",
+  "samples": 3,
+  "throttle": 8,
+  "ps_version": "7.6.0",
+  "results": [
+    {
+      "operation": "auth",
+      "median_ms": 547,
+      "min_ms": 216,
+      "max_ms": 547,
+      "bytes": null,
+      "extra": null
+    },
+    {
+      "operation": "task_read_markdown",
+      "median_ms": 1697,
+      "min_ms": 1168,
+      "max_ms": 1697,
+      "bytes": 35987,
+      "extra": null
+    },
+    {
+      "operation": "pagelisting_walker",
+      "median_ms": 227,
+      "min_ms": 186,
+      "max_ms": 227,
+      "bytes": null,
+      "extra": "pages=14"
+    },
+    {
+      "operation": "pages_parallel",
+      "median_ms": 1576,
+      "min_ms": 982,
+      "max_ms": 1576,
+      "bytes": 283972.0,
+      "extra": "n=14 throttle=8"
+    },
+    {
+      "operation": "pages_serial",
+      "median_ms": 4946,
+      "min_ms": 3624,
+      "max_ms": 4946,
+      "bytes": 283972.0,
+      "extra": "n=14"
+    },
+    {
+      "operation": "tasks_changed_7d",
+      "median_ms": 9973,
+      "min_ms": 1809,
+      "max_ms": 9973,
+      "bytes": null,
+      "extra": "tasks=93"
+    },
+    {
+      "operation": "rate_limits",
+      "median_ms": 0,
+      "min_ms": 0,
+      "max_ms": 0,
+      "bytes": null,
+      "extra": "limit=100 remaining=99 reset_in_s=60"
+    }
+  ]
+}
